@@ -1,0 +1,7 @@
+{
+  "name": "appforge",
+  "version": "1.0.0",
+  "description": "AppForge company website",
+  "author": "Ezzaldeen",
+  "scripts": { "start": "node server.js" }
+}

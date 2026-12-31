@@ -1,0 +1,56 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AppForge | Contact</title>
+  <meta name="description" content="Request a mobile app quote from AppForge.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark brand-bar" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">App<span>Forge</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+<li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+<li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+<li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+<li class="nav-item"><a class="nav-link active" href="contact.html" aria-current=page>Contact</a></li>
+</ul></div>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="container py-4 flex-grow-1">
+<nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Contact</li></ol></nav>
+<h1>Tell us about your app</h1><button class="btn btn-link px-0 mb-3" type="button" data-bs-toggle="modal" data-bs-target="#nextModal">What happens after I send this?</button>
+<form class="row g-3 needs-validation col-lg-8" novalidate>
+<div class="col-md-6"><div class="form-floating"><input class="form-control" id="name" name="name" placeholder="Name" autocomplete="name" required><label for="name">Full name</label><div class="invalid-feedback">Enter your name.</div></div></div>
+<div class="col-md-6"><div class="form-floating"><input class="form-control" id="email" name="email" type="email" placeholder="Email" autocomplete="email" required><label for="email">Email</label><div class="invalid-feedback">Enter a valid email.</div></div></div>
+<div class="col-md-6"><label class="form-label" for="platform">Platform</label><select class="form-select" id="platform" name="platform" required><option value="">Choose one</option><option>Android</option><option>iOS</option><option>Cross-platform</option></select><div class="invalid-feedback">Choose a platform.</div></div>
+<div class="col-md-6"><label class="form-label" for="budget">Budget (optional)</label><div class="input-group"><span class="input-group-text">$</span><input class="form-control" id="budget" name="budget" type="number" min="0"></div></div>
+<fieldset class="col-12"><legend class="fs-6">Company type</legend><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="company" id="startup" value="startup" required><label class="form-check-label" for="startup">Startup</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="company" id="business" value="business"><label class="form-check-label" for="business">Established business</label></div></fieldset>
+<div class="col-12"><label class="form-label" for="message">Project details</label><textarea class="form-control" id="message" name="message" rows="5" minlength="20" required></textarea><div class="invalid-feedback">Write at least 20 characters.</div></div>
+<div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="consent" required><label class="form-check-label" for="consent">You may contact me about this request</label></div></div>
+<div class="col-12"><button class="btn btn-primary" type="submit">Send request</button></div></form>
+</main>
+<footer class="brand-bar text-white py-4">
+  <div class="container"><div class="row g-3">
+    <div class="col-md-6"><p class="fw-bold mb-1">AppForge</p><p class="mb-0">Android, iOS and cross-platform apps for startups and established businesses.</p></div>
+    <div class="col-md-6 text-md-end"><a class="link-light" href="contact.html">Start a project</a><p class="mb-0 mt-2">&copy; 2026 AppForge (fictional company)</p></div>
+  </div></div>
+</footer>
+<div class="modal fade" id="nextModal" tabindex="-1" aria-labelledby="nextTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title h5" id="nextTitle">What happens next</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body">We review your request, arrange a short call, then send a written estimate.</div></div></div></div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3"><div class="toast text-bg-success" id="sentToast" role="status"><div class="toast-body">Form checked. This demo does not send data.</div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
